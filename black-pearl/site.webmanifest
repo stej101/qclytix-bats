@@ -1,0 +1,31 @@
+{
+  "id": "/black-pearl/",
+  "name": "Black Pearl Scheds2",
+  "short_name": "Black Pearl",
+  "description": "Queens Road roster, duty reference and private diary.",
+  "start_url": "/black-pearl/",
+  "scope": "/black-pearl/",
+  "display": "browser",
+  "theme_color": "#0c1420",
+  "background_color": "#0c1420",
+  "icons": [
+    {
+      "src": "/assets/black-pearl/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/black-pearl/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/black-pearl/android-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
